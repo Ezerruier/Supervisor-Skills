@@ -119,8 +119,9 @@ counts, and analysis outputs the author authorized. Keep original data
 and source documents intact. Record the unresolved items in an author note
 and block a submission-ready claim while required evidence is missing.
 
-Offer alternative evidence-backed wording, or a transparent statement of
-uncertainty or deviation. Let the author choose framing and placement.
+Apply the author's chosen framing and placement when asked to edit. State any
+material uncertainty or deviation and deliver the requested work. Offer further
+options when the author asks to compare them or a material choice remains open.
 A shorter draft still reports required outcomes, harms, and material
 deviations. Keep patient-level identifiers out of search queries and external
 reviews. Check the target journal's AI assistance policy, retaining any
@@ -198,9 +199,11 @@ Hard writing rules:
 7. **No internal scaffolding in the output.** CER skeletons, paradigm calls,
    chain checks all stay silent.
 8. **Report estimates and uncertainty regardless of statistical significance.**
-   Record outcome priority (primary, secondary, or exploratory) and timing
-   (prespecified, post hoc, or unverified) separately. Verify claims of
-   prespecification against dated records. Explain documented deviations
+   Record outcome priority (primary, secondary, or exploratory) separately
+   from when the analysis was decided. A dated record supports a
+   claim of documented prespecification. If the author confirms an earlier
+   decision documented later, report it with attribution and the confirmed
+   milestone. State when the plan was documented. Explain documented deviations
    and multiplicity handling in Methods. For a nonsignificant result,
    report the estimate and interval where available. Claim equivalence
    only if supported by the design and analysis. Use "descriptive" for

@@ -70,6 +70,9 @@ severe problem differs by paradigm:
   estimates with uncertainty, harms where applicable, ethics and consent,
   and analytic reproducibility. Compare study design, registration timing,
   prespecification, and amendments with dated protocol and analysis records.
+  Attribute retrospectively confirmed decisions to the author and identify
+  the analysis milestone they preceded. Record the plan documentation date
+  separately and flag any unresolved timing conflicts.
   Check the manuscript, supplements, flow diagram, and checklist as a package.
   Cite a local evidence pointer and a manuscript location for each gap.
   Treat missing documents as unverified and flag required gaps before
