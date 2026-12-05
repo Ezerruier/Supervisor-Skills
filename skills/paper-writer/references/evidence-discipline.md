@@ -103,7 +103,7 @@ supplied them, fall into five families:
 | Application scenarios | "photovoltaic farms", "autonomous driving" | only scenarios the user named |
 | Mechanisms and causal stories | "works because of spectral aliasing" | only mechanisms the user described |
 | Magnitudes and scale words | "hundreds of categories", "tenfold difference", "fewer than ten pixels" | only magnitudes the user gave |
-| Procedural and implementation detail | scale item counts, consent procedure, software versions, beam size, dates, missing-data rates | only what the user stated; otherwise omit |
+| Procedural and implementation detail | scale item counts, consent procedure, software versions, beam size, dates, missing-data rates | report documented details. Flag missing required information for author confirmation in the working notes |
 | Identifiers | case citations, statute numbers, standard numbers, arXiv IDs | only identifiers the user provided or retrieval confirmed |
 
 The general form: **a concrete detail the user did not provide is not written,

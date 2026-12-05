@@ -19,3 +19,5 @@ jobs:
         run: python scripts/lint_skills.py
       - name: Shared-reference sync check
         run: python scripts/check_shared_sync.py
+      - name: Draw.io batch manifest check
+        run: python -m unittest discover -s skills/drawio-reconstruction/tests

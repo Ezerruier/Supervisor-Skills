@@ -61,13 +61,13 @@ def main() -> int:
         if not canonical.exists():
             errors.append(f"canonical missing: {canonical_rel}")
             continue
-        canonical_body = strip_header(canonical.read_text())
+        canonical_body = strip_header(canonical.read_text(encoding="utf-8"))
         for copy_rel in copies:
             copy = repo_root / SKILL_ROOT / copy_rel
             if not copy.exists():
                 errors.append(f"copy missing: {copy_rel}")
                 continue
-            if strip_header(copy.read_text()) != canonical_body:
+            if strip_header(copy.read_text(encoding="utf-8")) != canonical_body:
                 errors.append(
                     f"out of sync: {copy_rel} differs from canonical {canonical_rel}"
                 )

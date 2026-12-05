@@ -63,6 +63,17 @@ severe problem differs by paradigm:
   papers additionally get coverage, reproducibility, and
   contamination checks; chemistry and materials get characterization
   completeness, purity, controls, replicates.
+- **Clinical / biomedical**: establish the design and article type, then use
+  the current target journal instructions and the matching
+  [EQUATOR reporting guideline](https://equator-network.org/reporting-guidelines/).
+  Verify outcome definitions, participant counts, missing data, effect
+  estimates with uncertainty, harms where applicable, ethics and consent,
+  and analytic reproducibility. Compare study design, registration timing,
+  prespecification, and amendments with dated protocol and analysis records.
+  Check the manuscript, supplements, flow diagram, and checklist as a package.
+  Cite a local evidence pointer and a manuscript location for each gap.
+  Treat missing documents as unverified and flag required gaps before
+  recommending submission. Check disclosure under the current journal policy.
 - **Humanities** (literature, history, philosophy, discourse
   analysis): weight whether the thesis is explicit and defensible,
   core concepts pinned down and stable across sections, the

@@ -103,6 +103,29 @@ Settle three things quickly, without interrogating the user:
   versus Final (the user said submission-ready; nothing pending is
   tolerated).
 
+### Biomedical manuscripts
+
+Identify the study design and the intended journal article type. Check the
+current official author instructions and the relevant reporting standard
+(CONSORT for randomized trials, STROBE for observational studies, PRISMA for
+systematic reviews). Choose extensions by design using the
+[EQUATOR reporting guidelines](https://equator-network.org/reporting-guidelines/).
+
+Before drafting, map each applicable requirement to its source and version,
+a draft location, a local evidence pointer, status (supported, missing,
+conflicting, or not applicable), and the proposed author action. Use the
+read-only protocol, registry history, statistical analysis plan, flow
+counts, and analysis outputs the author authorized. Keep original data
+and source documents intact. Record the unresolved items in an author note
+and block a submission-ready claim while required evidence is missing.
+
+Offer alternative evidence-backed wording, or a transparent statement of
+uncertainty or deviation. Let the author choose framing and placement.
+A shorter draft still reports required outcomes, harms, and material
+deviations. Keep patient-level identifiers out of search queries and external
+reviews. Check the target journal's AI assistance policy, retaining any
+required disclosure in the draft or submission package.
+
 ### Phase 2: Evidence
 
 Before any words, lay out what the evidence base contains.
@@ -154,15 +177,16 @@ Hard writing rules:
 1. **Never generate content from model memory.** Three legitimate origins
    only (user, retrieval, L0). Uncertain facts get verified through
    retrieval; verification failure means rewrite or delete, never tag.
-2. **Evidence level caps claim strength.** L1 supports anything; L2 supports
-   directional summaries; L3 supports citation-level statements only; L4
-   supports nothing.
+2. **Evidence level caps claim strength.** L1 supports the specific claims
+   warranted by the source and design. L2 supports directional summaries. L3
+   supports citation-level statements only. L4 supports no claim.
 3. **No invented specifics.** The five red-flag families (scenarios,
    mechanisms, magnitudes, procedures, identifiers) are the ban list;
    omission beats plausible invention every time.
-4. **Separate real from planned results.** Confirmed results: "we observe",
-   "results show". Expected or unconfirmed: "the authors report",
-   "preliminary results suggest".
+4. **Separate completed, tentative, and planned work.** Report observed
+   results only from actual analysis output. Describe preliminary results as
+   such when there are preliminary data. State expected outcomes as hypotheses
+   or plans outside the Results.
 5. **Never oversell for the author.** Without evidence: "may", "shows
    promise for", "is expected to".
 6. **Each section does its own job, once.** Introduction makes the reader
@@ -173,14 +197,14 @@ Hard writing rules:
    same finding appears in at most three sections.
 7. **No internal scaffolding in the output.** CER skeletons, paradigm calls,
    chain checks all stay silent.
-8. **Report null results plainly; label the analysis, not the result.** Give
-   an analysis its status once, in Methods: primary, secondary, exploratory,
-   or prespecified. A null result is "did not differ", "was not significant",
-   or "did not survive correction". Never relabel it "descriptive". Reserve
-   "descriptive" for analyses not intended for inference (feasibility or
-   pilot work, terminated or underpowered trials, illustrative maps), and
-   never pair it with a multiplicity threshold. One status label per
-   analysis family; captions may repeat it, running text should not.
+8. **Report estimates and uncertainty regardless of statistical significance.**
+   Record outcome priority (primary, secondary, or exploratory) and timing
+   (prespecified, post hoc, or unverified) separately. Verify claims of
+   prespecification against dated records. Explain documented deviations
+   and multiplicity handling in Methods. For a nonsignificant result,
+   report the estimate and interval where available. Claim equivalence
+   only if supported by the design and analysis. Use "descriptive" for
+   summaries genuinely without an inferential aim.
 
 ### Phase 4.5: Red flags (stop signals while writing)
 
@@ -192,7 +216,7 @@ Hard writing rules:
 | "This material's conductivity is roughly..." | Stop. No cross-material comparisons unless the user gave the numbers |
 | "This country's policy works like..." | Stop. Institutional detail only as the user described it |
 | "Background should mention the field's development" | Stop. Background claims beyond L0 need L1-L3 sources. Search; nothing found means do not write it |
-| "Readers expect consent details here" | Stop. Not provided means omitted |
+| "The journal requires ethics or consent details" | Record the gap for the author and request the governing document or confirmation. Flag it before submission |
 | "A complete-looking table is more professional" | Stop. `--` in a cell is 100 times safer than an invented value |
 | "This Discussion should be fuller" | Stop. Enrich with evidence, not invented mechanisms. Short and accurate beats long and hollow |
 | "This method could apply to solar farms / autonomous driving..." | Stop. The user named no such scenario |

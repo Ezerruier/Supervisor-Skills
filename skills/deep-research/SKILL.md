@@ -164,8 +164,14 @@ Switch what counts as strong evidence by field:
 
 - **CS / AI**: benchmarks, ablations, reproducibility; note model versions
   and evaluation conditions.
-- **Biomedicine**: trial phase, patient counts, follow-up length, approval
-  status.
+- **Biomedicine**: verify clinical claims using the primary study and
+  relevant registry entry. Use current regulators for approval status
+  in the stated jurisdiction and indication. Capture design, population,
+  intervention and comparator, outcome definitions, sample size, follow-up,
+  estimates with uncertainty, and harms when reported. Distinguish preprints,
+  interim analyses, observational findings, and randomized evidence.
+  Check publication corrections, retractions, and overlapping cohorts before
+  synthesizing evidence.
 - **Social science**: causal versus correlational designs (RCT, natural
   experiments, IV); effect sizes and heterogeneity.
 - **Economics and finance**: identification strategy (IV, DID, RDD);

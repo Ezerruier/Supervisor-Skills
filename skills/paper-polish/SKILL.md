@@ -149,33 +149,15 @@ reasonable-but-open findings; weak (may reflect, appears to) for speculation.
 See: references/academic-phrasebank.md for the full verb ladder and phrase
 alternatives.
 
-## Labelling non-significant results
+## Interpreting nonsignificant results
 
-`descriptive` describes what an analysis is for, not what its result happened
-to be. Recent trial and neuroimaging papers rarely use it for a null finding;
-they report the null result directly and label the analysis family once.
-
-Do:
-
-- Report the estimate, its CI, and p, then say what happened: "did not differ",
-  "was not significant", "did not survive correction for four tests".
-- Put the status in Methods: "secondary and not adjusted for multiplicity",
-  "exploratory", "prespecified".
-- Keep one status label per analysis family. A figure caption may repeat it
-  for self-containment; the running text should not.
-
-Do not:
-
-- Write "these analyses were descriptive" because the result was null.
-- Pair "descriptive" with a correction threshold ("descriptive; Bonferroni
-  p = 0.0125"): the two statements contradict each other.
-- Repeat "descriptive" twice in one paragraph, or once per figure and again
-  in the text, unless the figure caption must stand alone.
-
-Reserve "descriptive" for analyses genuinely not intended for inference:
-feasibility or pilot studies, terminated or underpowered trials,
-illustrative maps, descriptive summaries. When you use it, say why in the
-same breath ("descriptive and not used for cluster-level inference").
+Preserve the estimate, uncertainty interval, p value, and multiplicity
+handling where the source supplies them. Statistical significance never
+determines whether an analysis is primary, secondary, exploratory, or
+descriptive. Record analysis priority and timing separately. For claims of
+prespecification, use dated protocol, registry, or analysis-plan evidence.
+If timing is uncertain, flag it for the author. Use equivalence or absence
+of an effect only when the design and analysis support that claim.
 
 ## Be fair to prior work
 
@@ -186,11 +168,12 @@ Instead of "previous methods all fail", state the difference precisely:
 "Although previous studies showed X, their performance under Y remains
 unclear." This keeps integrity and still makes the gap plain.
 
-## Removing AI tone
+## Checking AI-assisted prose
 
-If the text was AI-generated or heavily AI-assisted, it often carries
-recognizable AI flavor. The goal is to make it read like a working researcher
-wrote it.
+Check citations, numbers, direction of effects, methods, and consistency
+against the supplied evidence. Preserve any required AI assistance disclosure
+under the target journal policy. Polish generic phrasing while retaining the
+author's voice, intended meaning, and supported claims.
 
 Before delivering, scan against the typical signals (grandiose framing, shallow
 -ing tails, marketing adjectives, high-frequency AI words, forced triads,
@@ -228,11 +211,11 @@ not translate line by line.
 
 ## Working on files versus pasted text
 
-When the draft lives in files in the workspace (LaTeX or Markdown), work on the
-files directly: make the edits in place, and let the version diff serve as the
-precise change record. Then give the author a short note listing only the
-meaning-risk items to confirm. This beats a prose description of edits, because
-every change is inspectable.
+When the draft lives in the workspace, edit the authorized manuscript
+working copy and use the version diff as the change record. For a requested
+redline, compare against the identified baseline. Preserve original data,
+protocols, registry exports, and analysis outputs. Present options and evidence
+for meaning-risk changes for the author to choose.
 
 When the user pastes text into the conversation, return the full polished text
 in the reply, followed by the change notes.

@@ -14,20 +14,22 @@ def iter_images(source_dir, recursive):
             yield path
 
 
-def output_pair_available(drawio_path, preview_path, overwrite):
+def output_pair_available(drawio_path, preview_path, overwrite, reserved):
+    if drawio_path.resolve() in reserved or preview_path.resolve() in reserved:
+        return False
     return overwrite or (not drawio_path.exists() and not preview_path.exists())
 
 
-def unique_output_pair(output_dir, stem, overwrite):
+def unique_output_pair(output_dir, stem, overwrite, reserved):
     candidate = output_dir / f"{stem}.drawio"
     preview = candidate.with_suffix(".png")
-    if output_pair_available(candidate, preview, overwrite):
+    if output_pair_available(candidate, preview, overwrite, reserved):
         return candidate, preview
     index = 2
     while True:
         revised = output_dir / f"{stem}-v{index}.drawio"
         revised_preview = revised.with_suffix(".png")
-        if output_pair_available(revised, revised_preview, overwrite):
+        if output_pair_available(revised, revised_preview, overwrite, reserved):
             return revised, revised_preview
         index += 1
 
@@ -36,10 +38,14 @@ def make_manifest(source_dir, output_dir, recursive=False, overwrite=False):
     source_dir = source_dir.resolve()
     output_dir = output_dir.resolve()
     entries = []
+    images = list(iter_images(source_dir, recursive))
+    reserved = {image.resolve() for image in images}
 
-    for index, image_path in enumerate(iter_images(source_dir, recursive), start=1):
-        stem = image_path.stem
-        drawio_path, preview_path = unique_output_pair(output_dir, stem, overwrite)
+    for index, image_path in enumerate(images, start=1):
+        drawio_path, preview_path = unique_output_pair(
+            output_dir, image_path.stem, overwrite, reserved
+        )
+        reserved.update((drawio_path.resolve(), preview_path.resolve()))
 
         entries.append(
             {
@@ -121,6 +127,9 @@ def main():
 
     if args.write:
         manifest_path = Path(args.manifest) if args.manifest else output_dir / "drawio_batch_manifest.json"
+        resolved_manifest = manifest_path.resolve()
+        if any(resolved_manifest == Path(entry["image"]) for entry in manifest["entries"]):
+            parser.error("--manifest must not overwrite a source image")
         manifest_path.parent.mkdir(parents=True, exist_ok=True)
         manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         print(f"wrote: {manifest_path}")

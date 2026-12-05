@@ -111,6 +111,11 @@ Before finalizing, run through [references/checklist.md](references/checklist.md
 
 Key flags:
 - Every W/Q has a guidance block.
+- For requests about study chronology, protocol changes, or added analyses,
+  confirm what was planned, performed, and edited using dated source records
+  and the revision diff. Offer defensible alternatives for author approval.
+  Identify an analysis added for peer review as such and link it to the
+  revised manuscript location.
 - No fabricated numbers.
 - Defensive phrases (e.g., "you misunderstood") flagged.
 - Overpromise risk flagged for scope_claim and evidence_gap types.

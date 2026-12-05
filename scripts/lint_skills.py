@@ -120,7 +120,7 @@ def check_pointers(skill_dir: Path, body: str) -> list[str]:
 def check_reference_file(path: Path) -> list[str]:
     errors: list[str] = []
     try:
-        text = path.read_text()
+        text = path.read_text(encoding="utf-8")
     except UnicodeDecodeError:
         errors.append(f"{path}: not valid UTF-8")
         return errors
@@ -159,7 +159,7 @@ def lint_skill(skill_dir: Path) -> list[str]:
         return errors
 
     try:
-        text = skill_md.read_text()
+        text = skill_md.read_text(encoding="utf-8")
     except UnicodeDecodeError:
         errors.append(f"{skill_md}: not valid UTF-8")
         return errors
