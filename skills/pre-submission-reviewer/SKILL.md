@@ -63,6 +63,11 @@ severe problem differs by paradigm:
   papers additionally get coverage, reproducibility, and
   contamination checks; chemistry and materials get characterization
   completeness, purity, controls, replicates.
+- **Clinical / biomedical analysis timing**: distinguish when an analysis
+  was decided, documented, and executed. Attribute a retrospectively confirmed
+  decision to the author and identify the milestone it preceded. Use dated
+  records to verify claims of contemporaneous documentation or registration.
+  Flag unresolved conflicts and missing material evidence before submission.
 - **Humanities** (literature, history, philosophy, discourse
   analysis): weight whether the thesis is explicit and defensible,
   core concepts pinned down and stable across sections, the

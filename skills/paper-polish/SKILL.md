@@ -46,9 +46,8 @@ an editor silently changing what the text claims.
 
 **Never silently make an edit that changes scientific meaning.** Concretely:
 
-- Do not strengthen or weaken the author's conclusion (turning "suggests" into
-  "proves", or "may be associated with" into "causes") unless you tell the
-  author and ask them to confirm.
+- Preserve the author's conclusion. Apply a supported change in claim strength
+  when the author has requested it, and identify the change at delivery.
 - Do not turn a correlation into a causal claim.
 - Do not quietly drop qualifiers such as "on this dataset", making a bounded
   conclusion look general.
@@ -56,10 +55,10 @@ an editor silently changing what the text claims.
   feels verbose. Suggest the cut; do not perform it and call it polishing.
 
 The test is simple. **Pure language edits** (grammar, word order, a smoother
-phrasing with identical meaning) are yours to make freely. **Edits that might
-touch meaning** are either not made, or made and explicitly flagged for the
-author to confirm. When unsure which class an edit falls into, treat it as the
-second class.
+phrasing with identical meaning) are yours to make freely. **Edits that touch
+meaning** can proceed when the author has supplied the relevant facts and asked
+for the change. Flag what changed at delivery. Put unresolved substantive
+choices in the author note and complete the rest of the edit.
 
 A useful self-check: after polishing, put your version beside the original and
 ask, sentence by sentence, "is the scientific meaning of this sentence the same
@@ -70,16 +69,10 @@ one the author wrote?" Every "not quite" is a place you must flag.
 Polishing means saying what the author already wrote, better. It does not mean
 completing the content.
 
-Add nothing that is not in the original:
-
-- no data, numbers, thresholds, or parameters;
-- no equations (if the original has none, do not "helpfully add one");
-- no experimental results or comparisons;
-- no citations;
-- no method names, framework names, or mechanistic explanations. Humanities and
-  qualitative fragments are especially easy to damage this way: if the original
-  only describes a phenomenon, do not dress it in "discourse analysis" or
-  "unlike prior work" that the author never wrote.
+For requested content corrections, use details the author expressly supplied
+for the edit or that the existing draft supports. Verify the source for added
+numbers, equations, results, citations, methods, and explanations. Preserve
+plain descriptions of phenomena and the author's labels for qualitative methods.
 
 If a passage genuinely lacks a piece of evidence or argument, **do not invent
 it**. Leave a short parenthetical note addressed to the author instead, for
@@ -96,9 +89,9 @@ So default to the light touch: **prefer the small edit over the big one, and no
 edit over the small one.** When the author's own wording is already hedged
 ("may", "to some extent"), do not "improve" it back into a stronger claim.
 
-If you believe the text deserves a structural rewrite beyond the sentence
-level, stop and say so, and let the author choose between "light polish" and
-"deep rewrite". Do not default to the deep end.
+When the author requests a structural rewrite, work at that scope. For a
+language-only edit, complete the polish and offer a structural rewrite as a
+follow-up if it would help the author's goal.
 
 ## One polishing pass
 
@@ -177,6 +170,10 @@ feasibility or pilot studies, terminated or underpowered trials,
 illustrative maps, descriptive summaries. When you use it, say why in the
 same breath ("descriptive and not used for cluster-level inference").
 
+Record analysis priority and timing separately. Use dated records for claims
+of documented prespecification. Attribute a decision confirmed retrospectively
+to the author and name the milestone it preceded and when it was documented.
+
 ## Be fair to prior work
 
 Do not flatten prior studies into a straw man to make the present paper look
@@ -230,9 +227,8 @@ not translate line by line.
 
 When the draft lives in files in the workspace (LaTeX or Markdown), work on the
 files directly: make the edits in place, and let the version diff serve as the
-precise change record. Then give the author a short note listing only the
-meaning-risk items to confirm. This beats a prose description of edits, because
-every change is inspectable.
+precise change record. Then give the author a short note identifying
+changes to scientific meaning, their basis, and any unresolved choices.
 
 When the user pastes text into the conversation, return the full polished text
 in the reply, followed by the change notes.
@@ -258,9 +254,9 @@ immediately.
 
 - Give the polished text first, as flowing prose, not annotated line by line.
 - After the text, briefly note the main edits: three to five items are enough.
-  Say clearly whether any edit might have touched scientific meaning and needs
-  confirmation, and where you recommended adding data or argument but did not
-  invent it.
+  Identify changes to scientific meaning and their basis. Flag any unresolved
+  choice that needs the author, then offer follow-up work where it advances
+  the requested goal.
 - For meaning-risk edits, the clearest form is a short before/after list:
   original sentence, revised sentence, why, and the risk, side by side, so the
   author can decide at a glance.

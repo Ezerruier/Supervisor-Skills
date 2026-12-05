@@ -103,6 +103,11 @@ Settle three things quickly, without interrogating the user:
   versus Final (the user said submission-ready; nothing pending is
   tolerated).
 
+When the author has selected a supported formulation or supplied a factual
+correction, apply it directly to the requested draft. Reconcile affected
+passages and records within scope. Describe material edits at delivery and
+offer useful follow-up options for the author to choose.
+
 ### Phase 2: Evidence
 
 Before any words, lay out what the evidence base contains.
@@ -174,8 +179,12 @@ Hard writing rules:
 7. **No internal scaffolding in the output.** CER skeletons, paradigm calls,
    chain checks all stay silent.
 8. **Report null results plainly; label the analysis, not the result.** Give
-   an analysis its status once, in Methods: primary, secondary, exploratory,
-   or prespecified. A null result is "did not differ", "was not significant",
+   an analysis its role once, in Methods: primary, secondary, or exploratory.
+   Record the timing separately. A dated record supports documented
+   prespecification. If the author retrospectively confirms an earlier
+   decision, attribute it to the author, identify the relevant analysis
+   milestone, and state when the plan was documented. A null result is
+   "did not differ", "was not significant",
    or "did not survive correction". Never relabel it "descriptive". Reserve
    "descriptive" for analyses not intended for inference (feasibility or
    pilot work, terminated or underpowered trials, illustrative maps), and
